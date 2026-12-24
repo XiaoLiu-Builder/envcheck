@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "envcheck"
+version = "0.1.0"
+description = "Keep .env and .env.example consistent: missing, extra, placeholder and duplicate keys."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.11"
+keywords = ["env", "dotenv", "cli", "validation", "devops", "configuration"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Development",
+]
+dependencies = []
+
+[project.scripts]
+envcheck = "envcheck.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
